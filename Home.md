@@ -1,1 +1,1 @@
-Welcome to the I-Am-Rich wiki!
+1. Create [MiCard](https://github.com/vijayshukla30/I-Am-Rich/wiki/Create-MiCard)
